@@ -33,8 +33,9 @@ public func ==<T: Interval, U: Interval>(lhs: T, rhs: U) -> Bool {
 }
 
 extension Interval {
-    public var hashValue: Int {
-        return start % 100 + end % 100
+    public func hash(into hasher: inout Hasher) {
+        hasher.combine(start)
+        hasher.combine(end)
     }
 }
 

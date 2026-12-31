@@ -38,6 +38,47 @@ This library is the Swift implementation of the afore-mentioned Aho-Corasick alg
 The algorithm is explained in great detail in the white paper written by
 Aho and Corasick: http://cr.yp.to/bib/1975/aho.pdf
 
+## Requirements
+
+- iOS 15.0+ / macOS 13.0+
+- Swift 6.4+ / Xcode 27.3+
+- Swift Package Manager or CocoaPods
+
+## Installation
+
+### Swift Package Manager
+
+Add the package to your `Package.swift` dependencies:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/Chihpin/Aho-Corasick-Swift.git", from: "3.0.0")
+],
+targets: [
+    .target(
+        name: "YourTarget",
+        dependencies: [
+            .product(name: "AhoCorasick", package: "Aho-Corasick-Swift")
+        ]
+    )
+]
+```
+
+### CocoaPods
+
+Add the following to your `Podfile`:
+
+```ruby
+pod 'Aho-Corasick', '~> 3.0'
+```
+
+## Supported Platforms
+
+| Platform | Minimum version | Integration |
+| --- | --- | --- |
+| iOS | 15.0 | Swift Package Manager, CocoaPods |
+| macOS | 13.0 | Swift Package Manager |
+
 ## Usage
 Setting up the Trie is a piece of cake:
 ```swift
